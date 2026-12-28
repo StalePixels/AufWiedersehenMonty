@@ -1,0 +1,38 @@
+{
+ "regions": [
+  {"name": "main", "page": 48, "first": "0x5B00",
+   "pieces": [{"file": 1, "offset": 8239, "length": 9472},
+              {"file": 1, "offset": 49465, "length": 1024},
+              {"file": 1, "offset": 17717, "length": 31744}]},
+  {"name": "tunes", "page": 54, "first": "0xC000",
+   "pieces": [{"file": 1, "offset": 58497, "length": 12000}]},
+  {"name": "voices", "page": 56, "first": "0xC000",
+   "pieces": [{"file": 1, "offset": 50493, "length": 8000}]}
+ ],
+ "groups": [
+  {"name": "main", "region": "main", "page": 57, "pages": 11, "pictures": ["cast", "tiles", "parts"]},
+  {"name": "tunes", "region": "tunes", "page": 57, "pages": 0, "pictures": []},
+  {"name": "voices", "region": "voices", "page": 57, "pages": 0, "pictures": []}
+ ],
+ "sets": [
+  {"name": "world", "first": 0, "count": 256},
+  {"name": "cast", "first": 0, "count": 256},
+  {"name": "shades", "first": 0, "count": 16}
+ ],
+ "pictures": [
+  {"id": "cast/p0", "region": "main", "address": "0x6000", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["cast"]},
+  {"id": "cast/p1", "region": "main", "address": "0x6400", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["cast"]},
+  {"id": "cast/p2", "region": "main", "address": "0x6800", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["cast"]},
+  {"id": "cast/p3", "region": "main", "address": "0x6C00", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["cast"]},
+  {"id": "cast/p4", "region": "main", "address": "0x7000", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["cast"]},
+  {"id": "cast/p5", "region": "main", "address": "0x7400", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["cast"]},
+  {"id": "cast/p6", "region": "main", "address": "0x7800", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["cast"]},
+  {"id": "cast/p7", "region": "main", "address": "0x7C00", "kind": "font", "width_bytes": 2, "height": 16, "count": 32, "sets": ["cast"]},
+  {"id": "tiles/t0", "region": "main", "address": "0xF400", "kind": "font", "width_bytes": 1, "height": 8, "count": 128, "sets": ["shades"]},
+  {"id": "tiles/t1", "region": "main", "address": "0xF800", "kind": "font", "width_bytes": 1, "height": 8, "count": 128, "sets": ["shades"]},
+  {"id": "parts/island", "region": "main", "address": "0xB416", "kind": "font", "width_bytes": 1, "height": 8, "count": 57, "sets": ["world"]},
+  {"id": "parts/rod", "region": "main", "address": "0x8085", "kind": "font", "width_bytes": 1, "height": 8, "count": 3, "sets": ["world"]},
+  {"id": "parts/head", "region": "main", "address": "0x83CD", "kind": "font", "width_bytes": 1, "height": 8, "count": 6, "sets": ["world"]}
+ ],
+ "data": []
+}
