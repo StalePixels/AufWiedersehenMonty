@@ -4,12 +4,19 @@ The Spectrum game Auf Wiedersehen Monty, by Gremlin Graphics, on the ZX Spectrum
 
 <img src="docs/screenshots/ello-ello.png" width="256" height="192" alt="Monty jumps between the platforms of Ello-Ello"> <img src="docs/screenshots/paris.png" width="256" height="192" alt="Monty under the Eiffel Tower"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The title, with two Montys">
 
-## What you need
+## Get the game
 
-- A ZX Spectrum Next. 1 MB is enough.
-- `AUFMONTY.TAP`, 70498 bytes. The program looks for it in its own folder. If it is not there, the program gets it with the WiFi module.
+The game is on SPUN, the Next's package manager: [Auf Wiedersehen Monty Enhancer](https://spun.nextbestnetwork.com/catalogue/zuj6n2). On a Next with SPUN:
 
-Put `AufWiedersehenMonty.nex` in a folder on the SD card and open it in the Browser.
+```
+.spun get zuj6n2
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/zuj6n2/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/auf_wiedersehen_monty](https://www.stalepixels.com/dev/spooge/auf_wiedersehen_monty/).
+
+## Start it
+
+Open `AufWiedersehenMonty.nex` in the NextZXOS Browser. The first run downloads the original tape image through the Next's WiFi and saves it as `AUFMONTY.TAP`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
 ## The game
 
